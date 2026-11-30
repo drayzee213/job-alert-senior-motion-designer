@@ -45,13 +45,82 @@
    "source_label": "Indeed",
    "title": "Aktuelle Jobangebote weltweit",
    "url": "https://de.indeed.com/viewjob?jk=64c49d5553223b58"
+  },
+  {
+   "ai_note": "",
+   "category": "vielleicht",
+   "company": "Techtive Games GmbH",
+   "description": "We're looking for an Animator to join our team as we move into full production on our debut game Ardem, an open world survival game developed in Unreal Engine 5. In this role, your focus is making Ardem's characters move like real people and its zombies move like something that used to be. We're going for grounded, natural, realistic animation, built on Epic's Game Animation Sample Project (GASP) and motion matching. You won't be animating everything from scratch: a big part of the job is taking existing animation packs from Fab and other stores, cleaning them up, reworking them and fitting them into our motion matching setup so that the result looks like it was made for Ardem — not bought for it. You'll work closely with our Tech Animator, Gameplay Programming and Tech Art, and you'll have real influence on how our animation pipeline evolves. One thing we care about a lot: we want people who actually play survival games. If you've spent hundreds of hours in the genre, you know the difference between a character that feels heavy and grounded. That's also why we'd love it if you share your Steam profile with your application — not as a gate, we're just genuinely curious where your gaming interests lie and how much they overlap with what we're building. Techtive Games is an ambitious indie studio based in Germany with a close knit team that focuses on building deep, interconnected gameplay systems and immersive, authentic worlds. We value creativity, ownership, and personal growth. Rather than working through rigid ticket pipelines, our team members are encouraged to actively shape systems, improve workflows, and grow together not only on Ardem, but on future projects as well. If you love making characters feel alive — and the dead feel uncomfortably close to alive — we'd love to hear from you. Tasks On a day to day basis, you will: Build and expand player locomotion and traversal on top of GASP: motion matching, Pose Search databases, Choosers and the Mover-based character setup Rework, clean up and adapt store animation packs (Fab and others): fixing foot sliding, pops and contact issues, adjusting timing and weight, and making sets from different sources feel like one consistent character Retarget and prepare animation data for our skeletons and characters, including curves, root motion and the metadata motion matching needs Create and polish realistic gameplay animations for survival: interactions, gathering and crafting, melee and ranged combat, hit reactions, injuries and deaths Build the zombie animation set: locomotion, attacks, hit reactions, staggers, falls and get-ups — realistic and believable, not cartoonish Work with physics-based animation: ragdolls, physical hit reactions and motion-matched get-ups that blend back into animation Use Control Rig and in-engine tools for fixes, layering and procedural adjustments (look-at, foot placement, pose warping) Keep animation performant in a large open world with many characters on screen — LODs, animation budgeting and sensible database sizes Work closely with our Tech Animator, Gameplay Programming and Tech Art to make sure animations hold up in-game, not just in the viewport Help troubleshoot and fix problems as they arise, from a visual, technical, and production perspective Requirements Previous experience on professional game projects Hands-on experience with motion matching in Unreal Engine — ideally with GASP — including building and debugging Pose Search databases A proven track record of reworking and integrating third-party animation (store packs, mocap libraries) to a consistent quality bar A strong eye for realistic human motion: weight, balance, momentum and timing Solid experience with motion capture cleanup and editing Strong skills in a major animation package (Maya, MotionBuilder or Blender) A reel and/or portfolio that shows in-game results, not just playblasts. On team pieces, tell us exactly what you did yourself; we do check. Solid understanding of retargeting, root motion and the Unreal animation pipeline (Animation Blueprints, Choosers, Blend Spaces, Montages) Ability to resolve issues from a visual, technical, and production perspective Strong communication skills — you can articulate ideas and questions across departments, and give and receive constructive feedback We'd appreciate a link to your Steam profile, so we can get a feel for where your interests lie and where they overlap with ours Fluent spoken and written English Bonus Skills Experience with Control Rig and in-engine animation authoring Experience with physics-based animation (Physics Control, physical animation, ragdoll blending) Creature or zombie animation experience Experience with multiplayer animation (replication, network-friendly setups) Experience setting up animation for many AI characters at once (crowds, animation budgeting) Experience working on open world games Experience working in an indie or small team environment Working Model Fully remote Freelance, with a full time option for candidates based in Germany Flexible working hours with a strong focus on ownership and trust Direct collaboration within a small, focused team Benefits Work on Ardem, a highly anticipated survival game — and help set a new benchmark for the genre you love Small team with high impact, results-driven mindset and fast decision-making High ownership and creative freedom — shape how Ardem moves, don't just fill tickets Work with the latest UE5 animation tech (motion matching, Choosers, physics-based animation) Flexible working hours (results > green dots) How We Hire First interview — We talk about Techtive, Ardem, and the role, and get a high-level picture of your skills and how you work. Animation test — If the first conversation goes well, you'll receive a small, practical test: a set of store animations and a basic brief. Your job is to rework and integrate them into a GASP-based motion matching setup so they look natural and grounded in-game. We're not looking for a beautiful isolated clip — we want to see it working on a character you can actually control. There's no fixed deadline, but we'll ask you to track roughly where your time went. Second interview — We go through your test together: your decisions, your process, and where you spent your time. Culture fit — The final conversation is less about craft and more about people: how you like to work, what you expect from a team, and whether we actually fit each other. We're a small, fully remote crew — who you are matters as much as what you build. The practical side (contract, conditions, start date) gets sorted here too. We know a test is a real time investment, and not everyone can afford that easily — we don't take it for granted. It's the fairest way we've found to judge actual craft over a polished reel, and it's the basis for a much better conversation in round two. Find more English Speaking Jobs in Germany on Arbeitnow",
+   "feed": "Arbeitnow",
+   "location": "Oberhaching",
+   "location_label": "Remote (Oberhaching)",
+   "posted": "2026-11-29",
+   "reasons": [
+    "Animator, Motion im Titel",
+    "Animation in der Beschreibung",
+    "Remote möglich (Region prüfen)"
+   ],
+   "remote": true,
+   "salary": null,
+   "score": 55,
+   "source": "arbeitnow",
+   "source_id": "animator-gameplay-motion-matching-oberhaching-181145",
+   "source_label": "Arbeitnow",
+   "title": "Animator (Gameplay & Motion Matching)",
+   "url": "https://www.arbeitnow.com/jobs/companies/techtive-games-gmbh/animator-gameplay-motion-matching-oberhaching-181145"
+  },
+  {
+   "ai_note": "",
+   "category": "vielleicht",
+   "company": "Promethion Industries",
+   "description": "About Promethion Industries Promethion Industries is a European defence technology company building autonomous supremacy systems for aerial and multi-domain operations. We design tightly integrated autonomy stacks in Europe to enable decisive autonomy for NATO-aligned forces, focusing on defensive and counter-system capabilities including anti-UAS and resilient autonomy under contested conditions. Your mission with us Develop event-based VIO and motion-estimation approaches for high-speed aerial robotics. Explore asynchronous optical flow, event-IMU fusion and direct velocity estimation. Develop continuous-time estimation approaches suitable for high-rate asynchronous sensing. Evaluate event-based methods for GNSS-denied and high-dynamic flight. Build and validate hybrid frame + event + IMU estimators. Investigate velocity-space estimation for terminal high-dynamic operation. Characterize failure modes including scale drift, low texture, sensor mismatch and high angular rates. Port promising research onto embedded compute and evaluate real latency and resource requirements. Work directly with the core state-estimation team to transition validated approaches into the main stack. The offboarding work specifically highlights event+IMU fusion, direct velocity estimation and event-based high-speed state estimation, alongside concrete concerns around scale drift and embedded compute limits. Neuromorphic VIO and OF (1) Your contribution to the team (required) Strong research or engineering background in VIO, visual odometry, SLAM or state estimation. Experience with event cameras or asynchronous sensing. Strong understanding of IMU fusion and nonlinear estimation. Strong C++ skills. Experience implementing research algorithms on real hardware. Strong understanding of sensor timing, calibration and high-rate data processing. Ability to work from academic literature to reproducible real-world implementation. Even if you don’t tick every box, we encourage you to apply - we’d love to hear from you. Find more English Speaking Jobs in Germany on Arbeitnow",
+   "feed": "Arbeitnow",
+   "location": "Berlin",
+   "location_label": "Berlin",
+   "posted": "2026-11-29",
+   "reasons": [
+    "Motion im Titel",
+    "Senior-Level",
+    "in Berlin"
+   ],
+   "remote": null,
+   "salary": null,
+   "score": 40,
+   "source": "arbeitnow",
+   "source_id": "senior-event-based-robotics-research-engineer-vio-motion-estimation-berlin-145879",
+   "source_label": "Arbeitnow",
+   "title": "Senior Event-Based Robotics Research Engineer — VIO & Motion Estimation",
+   "url": "https://www.arbeitnow.com/jobs/companies/promethion-industries/senior-event-based-robotics-research-engineer-vio-motion-estimation-berlin-145879"
+  },
+  {
+   "ai_note": "",
+   "category": "vielleicht",
+   "company": "Glimmer",
+   "description": "Shaping the future of early parenthood Pregnancy, childbirth, and early parenthood bring about a lot of changes, raising practical and emotional questions with each new phase. At Glimmer, we combine in-depth expert knowledge, a digital midwife consultation service, and practical tips in one app so families can find reliable answers, prenatal and postpartum recovery classes, and support all in one place. As a Product Designer in our team of 11 to 50 people in Berlin, you will help parents see more clearly what is happening right now, what is important, and what is right. Your first months at Glimmer You will take on the design of our digital product experiences, shaping how families navigate expert guidance and recovery classes through our app. In your first months, you will translate complex medical and emotional needs into intuitive interfaces that provide clarity during pregnancy and early parenthood. Design the in-app onboarding experience. Work with the PM and squad lead to find where users drop off. Then design and iterate on improvements that help new users reach value faster. Design for our acquisition funnels. Support the PM and squad lead with paid ad creative, landing pages, and App Store and Google Play listings, keeping the brand consistent from first ad to first session. Help raise the bar on our brand and UI. Work with the Product Design Lead to create distinctive, branded UX/UI that sets us apart as a category leader. Contribute to the Design System. Build and maintain components and patterns for product and marketing. Design conversion features. Work with the PM to design features that support trial, subscription and retention goals. Must Have 3+ years of product design experience, with work in a startup or scale-up. Strong visual craft, with a portfolio of distinctive, branded UI, not just templated screens. Experience designing for conversion, such as onboarding, sign-up or subscription flows. Comfortable using data, like funnels, A/B tests and analytics, to guide and judge design decisions. Works fast and iterates, shipping in small steps rather than waiting for perfect. Fluent in Figma, including components, auto layout and design system work. Works well with a PM, a squad lead and engineers, and hands off clearly. Good to Have Experience in a growth role that spans both product and marketing design. Marketing design work, such as paid social ads, landing pages or App Store and Google Play listings. Experience building or maintaining a design system. Has designed paywalls, pricing screens or subscription flows. User research experience, including running user interviews and usability tests and turning the findings into design changes. Web design experience, such as landing pages and marketing sites Uses Claude or similar AI tools to prototype and do research faster Background in health, femtech or another consumer subscription app. Lifecycle design, such as onboarding emails, push notifications and in-app messages. Motion design or prototyping skills for richer interactions German language fluency is a big plus. Working environment and benefits Company laptop for your daily work Flexible working hours to fit your schedule Pets allowed in the office Home office and remote work options Free beverages and free snacks provided Additional vacation days Your application Bring your design expertise to a team dedicated to supporting families from pregnancy through early parenthood. Send your application through the platform to start shaping these essential experiences with us. Find more English Speaking Jobs in Germany on Arbeitnow",
+   "feed": "Arbeitnow",
+   "location": "Berlin",
+   "location_label": "Berlin",
+   "posted": "2026-11-30",
+   "reasons": [
+    "Product/UX/UI im Titel",
+    "Animation, Figma in der Beschreibung",
+    "in Berlin"
+   ],
+   "remote": null,
+   "salary": null,
+   "score": 33,
+   "source": "arbeitnow",
+   "source_id": "product-designer-berlin-431028",
+   "source_label": "Arbeitnow",
+   "title": "Product Designer",
+   "url": "https://www.arbeitnow.com/jobs/companies/glimmer/product-designer-berlin-431028"
   }
  ],
  "digest_date": "2026-11-13",
- "heartbeat": "2026-11-29",
+ "heartbeat": "2026-11-30",
  "initialized_at": "2026-11-04T22:16+01:00",
- "last_fetch": "2026-11-29T15:17+01:00",
- "last_jobspy_run": "2026-11-29T15:17+01:00",
+ "last_fetch": "2026-11-30T17:58+01:00",
+ "last_jobspy_run": "2026-11-30T17:58+01:00",
  "paused": false,
  "seeded_feeds": [
   "Arbeitnow",
@@ -84,69 +153,69 @@
   "Indeed",
   "LinkedIn"
  ],
- "seen_count": 58,
+ "seen_count": 62,
  "sources": {
   "Arbeitnow": {
    "alerted": false,
    "fails": 0,
    "last_count": 900,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Arbeitsagentur": {
    "alerted": false,
    "fails": 0,
    "last_count": 5,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma ANTON": {
    "alerted": false,
    "fails": 0,
    "last_count": 7,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma Babbel": {
    "alerted": false,
    "fails": 0,
    "last_count": 10,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma Clue": {
    "alerted": false,
    "fails": 0,
-   "last_count": 2,
+   "last_count": 3,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma Delivery Hero": {
    "alerted": false,
    "fails": 0,
-   "last_count": 800,
+   "last_count": 795,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma Duolingo": {
    "alerted": false,
    "fails": 0,
    "last_count": 54,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma Figma": {
    "alerted": false,
    "fails": 0,
-   "last_count": 140,
+   "last_count": 136,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma GameDuell": {
    "alerted": false,
-   "fails": 0,
+   "fails": 1,
    "last_count": 3,
-   "last_error": null,
+   "last_error": "JOIN gameduell: Seitenstruktur unbekannt",
    "last_ok": "2026-11-29T15:17+01:00"
   },
   "Firma GetYourGuide": {
@@ -154,118 +223,118 @@
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma Goodgame Studios": {
    "alerted": false,
    "fails": 0,
    "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma HelloBetter": {
    "alerted": false,
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma InnoGames": {
    "alerted": false,
    "fails": 0,
    "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma Knowunity": {
    "alerted": false,
    "fails": 0,
    "last_count": 5,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma Kolibri Games": {
    "alerted": false,
    "fails": 0,
    "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma N26": {
    "alerted": false,
    "fails": 0,
-   "last_count": 27,
+   "last_count": 25,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma Oviva": {
    "alerted": false,
    "fails": 0,
-   "last_count": 31,
+   "last_count": 30,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma Rive": {
    "alerted": false,
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma StudySmarter": {
    "alerted": false,
    "fails": 0,
    "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma Trade Republic": {
    "alerted": false,
    "fails": 0,
-   "last_count": 45,
+   "last_count": 39,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma Travian Games": {
    "alerted": false,
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma Ubisoft": {
    "alerted": false,
    "fails": 0,
-   "last_count": 223,
+   "last_count": 224,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma Wooga": {
    "alerted": false,
    "fails": 0,
    "last_count": 3,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma YAZIO": {
    "alerted": false,
    "fails": 0,
    "last_count": 3,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma Yager": {
    "alerted": false,
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Firma simpleclub": {
    "alerted": false,
-   "fails": 0,
+   "fails": 1,
    "last_count": 2,
-   "last_error": null,
+   "last_error": "JOIN simpleclub: Seitenstruktur unbekannt",
    "last_ok": "2026-11-29T15:17+01:00"
   },
   "Firma sofatutor": {
@@ -273,25 +342,25 @@
    "fails": 0,
    "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "Indeed": {
    "alerted": false,
    "fails": 0,
-   "last_count": 3,
+   "last_count": 1,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   },
   "LinkedIn": {
    "alerted": false,
    "fails": 0,
-   "last_count": 15,
+   "last_count": 18,
    "last_error": null,
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_ok": "2026-11-30T17:58+01:00"
   }
  },
  "tg_offset": 845178886,
  "today": {
-  "date": "2026-11-29"
+  "date": "2026-11-30"
  }
 }
