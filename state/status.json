@@ -114,13 +114,35 @@
    "source_label": "Arbeitnow",
    "title": "Product Designer",
    "url": "https://www.arbeitnow.com/jobs/companies/glimmer/product-designer-berlin-431028"
+  },
+  {
+   "ai_note": "",
+   "category": "vielleicht",
+   "company": "German Association of the Automotive Industry (VDA)",
+   "description": "",
+   "feed": "LinkedIn",
+   "location": "Berlin, Berlin, Germany",
+   "location_label": "Berlin",
+   "posted": "2026-12-01",
+   "reasons": [
+    "Motion im Titel",
+    "in Berlin"
+   ],
+   "remote": false,
+   "salary": null,
+   "score": 30,
+   "source": "linkedin",
+   "source_id": "li-4496586017",
+   "source_label": "LinkedIn",
+   "title": "Grafikdesigner (m/w/d) – Print, Digital & Motion",
+   "url": "https://www.linkedin.com/jobs/view/4496586017"
   }
  ],
  "digest_date": "2026-11-13",
- "heartbeat": "2026-11-30",
+ "heartbeat": "2026-12-01",
  "initialized_at": "2026-11-04T22:16+01:00",
- "last_fetch": "2026-11-30T17:58+01:00",
- "last_jobspy_run": "2026-11-30T17:58+01:00",
+ "last_fetch": "2026-12-01T08:45+01:00",
+ "last_jobspy_run": "2026-12-01T08:45+01:00",
  "paused": false,
  "seeded_feeds": [
   "Arbeitnow",
@@ -153,67 +175,67 @@
   "Indeed",
   "LinkedIn"
  ],
- "seen_count": 62,
+ "seen_count": 63,
  "sources": {
   "Arbeitnow": {
    "alerted": false,
    "fails": 0,
    "last_count": 900,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Arbeitsagentur": {
    "alerted": false,
    "fails": 0,
    "last_count": 5,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma ANTON": {
    "alerted": false,
    "fails": 0,
    "last_count": 7,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma Babbel": {
    "alerted": false,
    "fails": 0,
    "last_count": 10,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma Clue": {
    "alerted": false,
    "fails": 0,
    "last_count": 3,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma Delivery Hero": {
    "alerted": false,
    "fails": 0,
-   "last_count": 795,
+   "last_count": 785,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma Duolingo": {
    "alerted": false,
    "fails": 0,
    "last_count": 54,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma Figma": {
    "alerted": false,
    "fails": 0,
-   "last_count": 136,
+   "last_count": 134,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma GameDuell": {
    "alerted": false,
-   "fails": 1,
+   "fails": 2,
    "last_count": 3,
    "last_error": "JOIN gameduell: Seitenstruktur unbekannt",
    "last_ok": "2026-11-29T15:17+01:00"
@@ -223,116 +245,116 @@
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma Goodgame Studios": {
    "alerted": false,
    "fails": 0,
    "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma HelloBetter": {
    "alerted": false,
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma InnoGames": {
    "alerted": false,
    "fails": 0,
    "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma Knowunity": {
    "alerted": false,
    "fails": 0,
    "last_count": 5,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma Kolibri Games": {
    "alerted": false,
    "fails": 0,
    "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma N26": {
    "alerted": false,
    "fails": 0,
    "last_count": 25,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma Oviva": {
    "alerted": false,
    "fails": 0,
    "last_count": 30,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma Rive": {
    "alerted": false,
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma StudySmarter": {
    "alerted": false,
    "fails": 0,
    "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma Trade Republic": {
    "alerted": false,
    "fails": 0,
    "last_count": 39,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma Travian Games": {
    "alerted": false,
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma Ubisoft": {
    "alerted": false,
    "fails": 0,
    "last_count": 224,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma Wooga": {
    "alerted": false,
    "fails": 0,
    "last_count": 3,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma YAZIO": {
    "alerted": false,
    "fails": 0,
    "last_count": 3,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma Yager": {
    "alerted": false,
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Firma simpleclub": {
    "alerted": false,
-   "fails": 1,
+   "fails": 2,
    "last_count": 2,
    "last_error": "JOIN simpleclub: Seitenstruktur unbekannt",
    "last_ok": "2026-11-29T15:17+01:00"
@@ -342,25 +364,25 @@
    "fails": 0,
    "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "Indeed": {
    "alerted": false,
    "fails": 0,
-   "last_count": 1,
+   "last_count": 2,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   },
   "LinkedIn": {
    "alerted": false,
    "fails": 0,
-   "last_count": 18,
+   "last_count": 5,
    "last_error": null,
-   "last_ok": "2026-11-30T17:58+01:00"
+   "last_ok": "2026-12-01T08:45+01:00"
   }
  },
  "tg_offset": 845178886,
  "today": {
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  }
 }
