@@ -210,10 +210,10 @@
   }
  ],
  "digest_date": "2026-11-13",
- "heartbeat": "2026-12-09",
+ "heartbeat": "2026-12-10",
  "initialized_at": "2026-11-04T22:16+01:00",
- "last_fetch": "2026-12-09T19:59+01:00",
- "last_jobspy_run": "2026-12-09T19:59+01:00",
+ "last_fetch": "2026-12-10T09:19+01:00",
+ "last_jobspy_run": "2026-12-10T09:19+01:00",
  "paused": false,
  "seeded_feeds": [
   "Arbeitnow",
@@ -253,67 +253,67 @@
    "fails": 0,
    "last_count": 900,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Arbeitsagentur": {
    "alerted": false,
    "fails": 0,
-   "last_count": 8,
+   "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma ANTON": {
    "alerted": false,
    "fails": 0,
    "last_count": 7,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma Babbel": {
    "alerted": false,
    "fails": 0,
-   "last_count": 7,
+   "last_count": 6,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma Clue": {
    "alerted": false,
    "fails": 0,
    "last_count": 7,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma Delivery Hero": {
    "alerted": false,
    "fails": 0,
-   "last_count": 799,
+   "last_count": 801,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma Duolingo": {
    "alerted": false,
    "fails": 0,
    "last_count": 62,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma Figma": {
    "alerted": false,
    "fails": 0,
    "last_count": 147,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma GameDuell": {
    "alerted": true,
-   "fails": 8,
+   "fails": 9,
    "last_count": 3,
    "last_error": "JOIN gameduell: Seitenstruktur unbekannt",
    "last_ok": "2026-11-29T15:17+01:00"
   },
   "Firma GetYourGuide": {
    "alerted": true,
-   "fails": 6,
+   "fails": 7,
    "last_count": 0,
    "last_error": "Greenhouse getyourguide: HTTP 404",
    "last_ok": "2026-12-01T08:45+01:00"
@@ -323,109 +323,109 @@
    "fails": 0,
    "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma HelloBetter": {
    "alerted": false,
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma InnoGames": {
    "alerted": false,
    "fails": 0,
    "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma Knowunity": {
    "alerted": false,
    "fails": 0,
    "last_count": 6,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma Kolibri Games": {
    "alerted": false,
    "fails": 0,
    "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma N26": {
    "alerted": false,
    "fails": 0,
-   "last_count": 25,
+   "last_count": 27,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma Oviva": {
    "alerted": false,
    "fails": 0,
-   "last_count": 28,
+   "last_count": 29,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma Rive": {
    "alerted": false,
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma StudySmarter": {
    "alerted": false,
    "fails": 0,
    "last_count": 3,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma Trade Republic": {
    "alerted": false,
    "fails": 0,
    "last_count": 39,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma Travian Games": {
    "alerted": false,
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma Ubisoft": {
    "alerted": false,
    "fails": 0,
-   "last_count": 246,
+   "last_count": 244,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma Wooga": {
    "alerted": false,
    "fails": 0,
    "last_count": 3,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma YAZIO": {
    "alerted": false,
    "fails": 0,
    "last_count": 1,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma Yager": {
    "alerted": false,
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Firma simpleclub": {
    "alerted": true,
-   "fails": 8,
+   "fails": 9,
    "last_count": 2,
    "last_error": "JOIN simpleclub: Seitenstruktur unbekannt",
    "last_ok": "2026-11-29T15:17+01:00"
@@ -435,25 +435,25 @@
    "fails": 0,
    "last_count": 5,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "Indeed": {
    "alerted": false,
    "fails": 0,
    "last_count": 3,
    "last_error": null,
-   "last_ok": "2026-12-09T19:59+01:00"
+   "last_ok": "2026-12-10T09:19+01:00"
   },
   "LinkedIn": {
    "alerted": false,
-   "fails": 1,
-   "last_count": 23,
-   "last_error": "LinkedIn: response status code 429 (blocked: use a proxy)",
-   "last_ok": "2026-12-08T18:13+01:00"
+   "fails": 0,
+   "last_count": 16,
+   "last_error": null,
+   "last_ok": "2026-12-10T09:19+01:00"
   }
  },
  "tg_offset": 845178886,
  "today": {
-  "date": "2026-12-09"
+  "date": "2026-12-10"
  }
 }
