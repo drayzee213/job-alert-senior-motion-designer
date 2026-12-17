@@ -139,3 +139,23 @@ def test_bamboohr(monkeypatch):
     monkeypatch.setattr(ats.http, "get", lambda *a, **k: FakeResp(data))
     j = ats.bamboohr(COMPANY)[0]
     assert j.url == "https://testfirma.bamboohr.com/careers/47" and j.location == "Berlin"
+
+
+def test_join_neues_seitenformat_dezember_2026():
+    html = ('<html><script type="application/ld+json">{"@type":"Organization"}</script>'
+            '<script type="application/json" id="island-page-data">{"pageData":{"job":null,"jobs":{"items":['
+            '{"idParam":"17030585-game-ui-artist-unity-2d-f-m-d","id":16502772,"title":"Game UI Artist (Unity 2D) (f/m/d*)",'
+            '"workplaceType":"HYBRID","city":{"cityName":"Berlin","countryName":"Germany"}},'
+            '{"idParam":"16999630-account-executive","id":1,"title":"Account Executive (Remote)",'
+            '"workplaceType":"REMOTE","city":{"cityName":"Berlin"}}]}}}</script></html>')
+    jobs = ats.parse_join_html(html, COMPANY)
+    assert [j.title for j in jobs] == ["Game UI Artist (Unity 2D) (f/m/d*)", "Account Executive (Remote)"]
+    assert jobs[0].url == "https://join.com/companies/testfirma/17030585-game-ui-artist-unity-2d-f-m-d"
+    assert jobs[0].location == "Berlin" and jobs[1].remote is True
+
+
+def test_join_unbekannte_struktur_meldet_fehler():
+    import pytest
+    from jobalarm.models import SourceError
+    with pytest.raises(SourceError):
+        ats.parse_join_html("<html><body>nichts</body></html>", COMPANY)

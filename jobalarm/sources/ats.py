@@ -194,18 +194,35 @@ def workable(c: dict[str, Any]) -> list[Job]:
 
 
 # ---------------------------------------------------------------- JOIN
+JSON_SCRIPT_RE = re.compile(r'<script[^>]*type="application/json"[^>]*>(.*?)</script>', re.S)
 NEXT_DATA_RE = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
 
 
 def join(c: dict[str, Any]) -> list[Job]:
     """JOIN hat keine dokumentierte Schnittstelle; wir lesen die Firmenseite
-    join.com/companies/<kennung> und die darin eingebetteten Daten (__NEXT_DATA__)."""
+    join.com/companies/<kennung> und die darin eingebetteten Daten. Seit 12/2026 stehen sie
+    in <script type="application/json" id="island-page-data">, davor in __NEXT_DATA__."""
     resp = http.get(f"https://join.com/companies/{c['kennung']}",
                     headers={"User-Agent": http.BROWSER_UA}, what=f"JOIN {c['kennung']}")
-    m = NEXT_DATA_RE.search(resp.text)
-    if not m:
+    return parse_join_html(resp.text, c)
+
+
+def parse_join_html(html_text: str, c: dict[str, Any]) -> list[Job]:
+    blocks = NEXT_DATA_RE.findall(html_text) + JSON_SCRIPT_RE.findall(html_text)
+    found: dict[str, Job] = {}
+    recognised = False
+    for block in blocks:
+        try:
+            data = json.loads(block)
+        except ValueError:
+            continue
+        if "idParam" in block or '"jobs"' in block:
+            recognised = True
+        for job in parse_join(data, c):
+            found.setdefault(job.source_id, job)
+    if not recognised:
         raise SourceError(f"JOIN {c['kennung']}: Seitenstruktur unbekannt")
-    return parse_join(json.loads(m.group(1)), c)
+    return list(found.values())
 
 
 def parse_join(data: Any, c: dict[str, Any]) -> list[Job]:

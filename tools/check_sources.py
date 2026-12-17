@@ -35,6 +35,7 @@ FINGERPRINTS = [
     ("teamtailor", r"([A-Za-z0-9-]+)\.teamtailor\.com"),
     ("bamboohr", r"([A-Za-z0-9-]+)\.bamboohr\.com"),
     ("ashby", r"jobs\.ashbyhq\.com/([A-Za-z0-9_.%-]+)"),
+    ("ashby", r"api\.ashbyhq\.com/posting-api/job-board/([A-Za-z0-9_.%-]+)"),
     ("personio", r"([A-Za-z0-9-]+)\.jobs\.personio\.(?:de|com)"),
     ("recruitee", r"([A-Za-z0-9-]+)\.recruitee\.com"),
     ("smartrecruiters", r"(?:jobs|careers)\.smartrecruiters\.com/([A-Za-z0-9_-]+)"),

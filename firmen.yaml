@@ -49,7 +49,7 @@ firmen:
   - {name: Rive, system: workable, kennung: rivecareers, notiz: "das Rive-Tool selbst, remote"}
   - {name: Trade Republic, system: greenhouse, kennung: traderepublicbank, notiz: "Berlin, starkes Motion-Design"}
   - {name: N26, system: greenhouse, kennung: n26, notiz: "Berlin"}
-  - {name: GetYourGuide, system: greenhouse, kennung: getyourguide, notiz: "Berlin"}
+  - {name: GetYourGuide, system: ashby, kennung: getyourguide, notiz: "Berlin (seit 12/2026 Ashby statt Greenhouse)"}
   - {name: Delivery Hero, system: smartrecruiters, kennung: DeliveryHero, notiz: "Berlin, großes Design-Team"}
   - {name: Figma, system: greenhouse, kennung: figma, notiz: "Berlin-Office"}
 
