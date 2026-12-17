@@ -1,34 +1,10 @@
 {
- "digest": [
-  {
-   "ai_note": "",
-   "category": "vielleicht",
-   "company": "Almedia",
-   "description": "Our bar is high, and this is the best place for ambitious builders. Bootstrapped and profitable from day one, Almedia is Germany’s fastest-growing company (FT1000). Join us as we build the global leader in rewards, at a $1bn+ revenue run rate and climbing fast. Founding Product Designer €90K – €120K Freecash is a rewards app used by 95M+ people. We're hiring a Founding Product Designer who holds every screen to the standard of the best consumer apps and owns product experiences end to end, working directly with our CEO and VP of Product. What you'll own Own the UI and UX, from concept to implementation. Shape how every flow works and how every screen looks, so the experience is intuitive, visually compelling and built around what users need. Own the design process. Take work from discovery to launch, balancing speed, quality and impact. Work directly with our CEO and VP of Product. No layers in between. Work across teams. Partner with Product, Engineering and Data Science so every design fits business goals and can be built. Validate with research. Run user research, usability testing and data analysis to inform and refine your design decisions. Communicate and lead. Drive design critiques, stakeholder discussions and alignment sessions, and explain the reasoning behind every call. What you'll bring You've designed mobile-first products for 5+ years. Your portfolio shows UI and UX work that made a real impact. You have outstanding visual design skills. You have a keen eye for detail, hierarchy and accessibility. You communicate and collaborate well. You work across teams and present your designs persuasively. You're data-driven. You use research and analytics to guide decisions and measure success. What puts you ahead You've been a founding or solo designer. You've taken a product from 0 to 1 with no one to hand it off to, owning every design decision yourself. You've worked with motion design. You use motion to bring interfaces to life. You've designed gamified elements. You know how to make a product more engaging through game mechanics. What makes you a great fit 🌟 Own everything. You find the problem and solve it without waiting to be asked. Raise the bar. Good enough isn't. You notice the details others miss. Move fast. You decide with incomplete information and change course when the numbers say so. Why Almedia? Scale With Almedia: Grow alongside a startup that has been profitable from day one. Central Berlin Office: Work from a fully-stocked modern office built for collaboration, accessible from all around Berlin. Other Benefits: Transport subsidy, breakfasts and lunches, language learning, Urban Sports Club, and more. We believe in fostering talent, evaluating all skill levels during the hiring process, and providing a clear path for growth. Almedia is an equal opportunity employer. We embrace and celebrate diversity, and encourage individuals from all backgrounds to apply. Compensation: €90K – €120K • €90K – €120K Find Jobs in Germany on Arbeitnow",
-   "feed": "Arbeitnow",
-   "location": "Berlin",
-   "location_label": "Berlin",
-   "posted": "2026-12-16",
-   "reasons": [
-    "Product/UX/UI im Titel",
-    "Gamification, Animation in der Beschreibung",
-    "in Berlin"
-   ],
-   "remote": null,
-   "salary": null,
-   "score": 40,
-   "source": "arbeitnow",
-   "source_id": "founding-product-designer-berlin-180772",
-   "source_label": "Arbeitnow",
-   "title": "Founding Product Designer",
-   "url": "https://www.arbeitnow.com/jobs/companies/almedia/founding-product-designer-berlin-180772"
-  }
- ],
- "digest_date": "2026-12-12",
- "heartbeat": "2026-12-16",
+ "digest": [],
+ "digest_date": "2026-12-17",
+ "heartbeat": "2026-12-17",
  "initialized_at": "2026-11-04T22:16+01:00",
- "last_fetch": "2026-12-16T16:59+01:00",
- "last_jobspy_run": "2026-12-16T16:59+01:00",
+ "last_fetch": "2026-12-17T12:16+01:00",
+ "last_jobspy_run": "2026-12-17T12:16+01:00",
  "paused": false,
  "seeded_feeds": [
   "Arbeitnow",
@@ -68,207 +44,208 @@
    "fails": 0,
    "last_count": 900,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Arbeitsagentur": {
    "alerted": false,
    "fails": 0,
-   "last_count": 9,
+   "last_count": 11,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma ANTON": {
    "alerted": false,
    "fails": 0,
    "last_count": 7,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma Babbel": {
    "alerted": false,
    "fails": 0,
    "last_count": 8,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma Clue": {
    "alerted": false,
    "fails": 0,
    "last_count": 5,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma Delivery Hero": {
    "alerted": false,
    "fails": 0,
-   "last_count": 795,
+   "last_count": 793,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma Duolingo": {
    "alerted": false,
    "fails": 0,
    "last_count": 60,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma Figma": {
    "alerted": false,
    "fails": 0,
-   "last_count": 153,
+   "last_count": 155,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma GameDuell": {
-   "alerted": true,
-   "fails": 12,
+   "alerted": false,
+   "fails": 0,
    "last_count": 3,
-   "last_error": "JOIN gameduell: Seitenstruktur unbekannt",
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_error": null,
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma GetYourGuide": {
-   "alerted": true,
-   "fails": 10,
-   "last_count": 0,
-   "last_error": "Greenhouse getyourguide: HTTP 404",
-   "last_ok": "2026-12-01T08:45+01:00"
+   "alerted": false,
+   "fails": 0,
+   "last_count": 77,
+   "last_error": null,
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma Goodgame Studios": {
    "alerted": false,
    "fails": 0,
    "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma HelloBetter": {
    "alerted": false,
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma InnoGames": {
    "alerted": false,
    "fails": 0,
    "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma Knowunity": {
    "alerted": false,
    "fails": 0,
    "last_count": 6,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma Kolibri Games": {
    "alerted": false,
    "fails": 0,
    "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma N26": {
    "alerted": false,
    "fails": 0,
-   "last_count": 26,
+   "last_count": 24,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma Oviva": {
    "alerted": false,
    "fails": 0,
    "last_count": 31,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma Rive": {
    "alerted": false,
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma StudySmarter": {
    "alerted": false,
    "fails": 0,
    "last_count": 3,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma Trade Republic": {
    "alerted": false,
    "fails": 0,
    "last_count": 36,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma Travian Games": {
    "alerted": false,
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma Ubisoft": {
    "alerted": false,
    "fails": 0,
-   "last_count": 240,
+   "last_count": 242,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma Wooga": {
    "alerted": false,
    "fails": 0,
-   "last_count": 3,
+   "last_count": 2,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma YAZIO": {
    "alerted": false,
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma Yager": {
    "alerted": false,
    "fails": 0,
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma simpleclub": {
-   "alerted": true,
-   "fails": 12,
+   "alerted": false,
+   "fails": 0,
    "last_count": 2,
-   "last_error": "JOIN simpleclub: Seitenstruktur unbekannt",
-   "last_ok": "2026-11-29T15:17+01:00"
+   "last_error": null,
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Firma sofatutor": {
    "alerted": false,
    "fails": 0,
-   "last_count": 5,
+   "last_count": 4,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "Indeed": {
    "alerted": false,
    "fails": 0,
-   "last_count": 4,
+   "last_count": 3,
    "last_error": null,
-   "last_ok": "2026-12-16T16:59+01:00"
+   "last_ok": "2026-12-17T12:16+01:00"
   },
   "LinkedIn": {
    "alerted": false,
-   "fails": 2,
-   "last_count": 10,
-   "last_error": "LinkedIn: response status code 429 (blocked: use a proxy)",
-   "last_ok": "2026-12-12T21:46+01:00"
+   "fails": 0,
+   "last_count": 22,
+   "last_error": null,
+   "last_ok": "2026-12-17T12:16+01:00"
   }
  },
  "tg_offset": 845178886,
  "today": {
-  "date": "2026-12-16"
+  "date": "2026-12-17",
+  "vielleicht": 1
  }
 }
