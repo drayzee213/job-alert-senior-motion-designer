@@ -19,6 +19,7 @@ class Telegram:
         self.token = token
         self.chat_id = str(chat_id)
         self.dry_run = dry_run
+        self.silent = False  # True = ohne Ton (nachts)
         self.sent: list[str] = []
 
     def _call(self, method: str, payload: dict[str, Any], timeout: float = 30) -> dict[str, Any]:
@@ -52,6 +53,7 @@ class Telegram:
                 "text": chunk,
                 "parse_mode": "HTML",
                 "link_preview_options": {"is_disabled": not preview},
+                "disable_notification": self.silent,
             })
             time.sleep(1.1)  # Telegram erlaubt ca. 1 Nachricht/Sekunde pro Chat
 

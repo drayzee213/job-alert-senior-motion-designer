@@ -2,13 +2,13 @@ name: Job-Alarm
 
 on:
   schedule:
-    # Zeiten in UTC. 5–21 Uhr UTC deckt 7–22 Uhr Berlin im Sommer und Winter ab;
-    # das genaue Zeitfenster prüft der Bot selbst (config.yaml -> benachrichtigung).
     # Krumme Minuten, weil zur vollen Stunde viele Läufe warten.
     # ACHTUNG: GitHub führt Zeitpläne oft stark verspätet oder gar nicht aus. Zuverlässig
     # wird es mit dem externen Auslöser cron-job.org (siehe README). Dieser Zeitplan ist
     # dann nur noch die Reserve; doppelte Abfragen verhindert der Bot selbst.
-    - cron: "17,47 5-21 * * *"
+    # Alle 5 Minuten (ohne :00/:30), rund um die Uhr: GitHub führt nur einen kleinen Teil davon
+    # aus. Der Bot fragt höchstens alle 20 Minuten ab und sendet nachts ohne Ton.
+    - cron: "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"
   workflow_dispatch:
     inputs:
       uebersicht:

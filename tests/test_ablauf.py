@@ -6,6 +6,7 @@ from jobalarm.models import Job
 
 SENT: list[str] = []
 FAILING: dict[str, str] = {}
+LEISE: list[bool] = []
 
 
 class FakeTelegram:
@@ -16,6 +17,7 @@ class FakeTelegram:
 
     def send(self, text, preview=False):
         SENT.append(text)
+        LEISE.append(getattr(self, "silent", False))
 
     def get_commands(self, offset):
         cmds, FakeTelegram.pending = list(FakeTelegram.pending), []
@@ -36,6 +38,7 @@ def job(i, title, company="Firma GmbH", source="arbeitsagentur", location="Berli
 def env(tmp_path, monkeypatch):
     SENT.clear()
     FAILING.clear()
+    LEISE.clear()
     FakeTelegram.pending = []
     monkeypatch.setattr(state_mod, "STATE_DIR", tmp_path)
     monkeypatch.setattr(main, "Telegram", FakeTelegram)
@@ -240,3 +243,30 @@ def test_alle_ohne_treffer(env):
     SENT.clear()
     run("--uebersicht")
     assert any(m.startswith("📋") and "keine passende Stelle" in m for m in SENT)
+
+
+def test_nachts_wird_abgefragt_aber_ohne_ton_gesendet(env, monkeypatch):
+    feed, _ = env
+    run()
+    SENT.clear()
+    LEISE.clear()
+    monkeypatch.setattr(main, "in_window", lambda now, cfg: False)
+    feed.append(job(1, "Senior Motion Designer"))
+    main.main([])  # geplanter Lauf in der Nacht
+    assert len(job_messages()) == 1
+    assert LEISE == [True]
+
+
+def test_liegengebliebene_sammelnachricht_kommt_am_naechsten_tag(env, monkeypatch):
+    feed, _ = env
+    real_hm = main._hm
+    monkeypatch.setattr(main, "_hm", lambda text: (24, 0) if text == "20:00" else real_hm(text))
+    run()
+    st = state_mod.State()
+    st.status["digest"] = [{**job(9, "Senior Product Designer", description="Animationen").to_dict(),
+                            "queued": "2000-01-01"}]
+    st.save()
+    SENT.clear()
+    run()  # tagsüber, aber Eintrag ist von einem früheren Tag -> jetzt senden
+    assert any(m.startswith("🌙") for m in SENT)
+    assert state_mod.State().status["digest"] == []

@@ -194,3 +194,14 @@ def test_maskottchen_allein_reicht_nicht_ohne_fachbegriff_im_titel():
 ])
 def test_berlin_label_kurz(location, label):
     assert classify_location(location)[1] == label
+
+
+@pytest.mark.parametrize("title", [
+    # Fehltreffer aus dem Dezember 2026
+    "AI Performance Evaluator, Film, Theatre & Animation | Castilian Spanish Language",
+    "Aktuelle Jobangebote weltweit",
+    "Senior Event-Based Robotics Research Engineer (VIO/Motion Estimation)",
+    "Initiativbewerbung",
+])
+def test_fehltreffer_dezember(title):
+    assert score_job(make(title, description="Rive, Lottie, After Effects"), CFG).category == "nein"

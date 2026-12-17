@@ -117,6 +117,9 @@ bewertung:
     - 'animateur|animatrice|kinderanimation|freizeitanimat|hotelanimat|club ?animat|d.animation|[ée]v[ée]nementiel'
     - 'motion control|motion planning|motion software|bewegungstherap'
     - 'mediengestalter.*(print|druck)|druckvorstufe'
+    - 'evaluator|annotat|\brater\b|ai trainer|data label|transkrib|transcri'
+    - 'jobangebote|stellenangebote|initiativbewerbung|open application|general application|talent ?(pool|community)'
+    - 'motion (estimation|tracking|sensor)|robotik|robotics'
 
   ausschluss_beschreibung:    # nur für sehr eindeutige Fälle
     - 'dies ist eine (praktikums|werkstudenten)stelle'
@@ -140,7 +143,8 @@ bewertung:
 # Benachrichtigungen
 # ---------------------------------------------------------------------
 benachrichtigung:
-  aktiv_von: "07:00"          # Uhrzeit Berlin
+  aktiv_von: "07:00"          # Uhrzeit Berlin: in diesem Zeitfenster mit Ton
+  nachts: leise               # außerhalb: "leise" = trotzdem abfragen, ohne Ton senden; "aus" = nichts tun
   aktiv_bis: "22:30"
   sammelnachricht_ab: "20:00" # "Vielleicht"-Treffer kommen ab dieser Uhrzeit gesammelt
   max_sofort_pro_lauf: 10     # Rest wandert in die Sammelnachricht

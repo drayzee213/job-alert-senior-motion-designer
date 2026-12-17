@@ -158,9 +158,14 @@ def run(args: argparse.Namespace) -> int:
     tg = Telegram(token, chat_id, dry_run=args.dry_run)
 
     if not args.force and not in_window(now, cfg):
-        print(f"{now:%H:%M} Uhr – außerhalb der Zeit {cfg['benachrichtigung']['aktiv_von']}–"
-              f"{cfg['benachrichtigung']['aktiv_bis']}, nichts zu tun.")
-        return 0
+        n = cfg["benachrichtigung"]
+        if str(n.get("nachts", "leise")).lower() != "leise":
+            print(f"{now:%H:%M} Uhr – außerhalb der Zeit {n['aktiv_von']}–{n['aktiv_bis']}, nichts zu tun.")
+            return 0
+        # GitHub startet viele Läufe verspätet in der Nacht: trotzdem abfragen, aber ohne Ton senden
+        tg.silent = True
+        log.append(f"🌙 {now:%H:%M} Uhr (außerhalb {n['aktiv_von']}–{n['aktiv_bis']}): "
+                   "Nachrichten kommen ohne Ton.")
 
     # ---- 1) Telegram-Befehle
     want_status = False
@@ -289,11 +294,14 @@ def run(args: argparse.Namespace) -> int:
             log.append(f"📤 Sofort: {job.title} – {job.company} ({job.score} P., Link: {why})")
     for job in to_digest:
         state.remember(job.uid, fingerprint(job.company, job.title), "vielleicht", today)
-        state.status["digest"].append(job.to_dict())
+        state.status["digest"].append({**job.to_dict(), "queued": today})
         log.append(f"📥 Vielleicht: {job.title} – {job.company} ({job.score} P.)")
 
     digest_at = _hm(cfg["benachrichtigung"].get("sammelnachricht_ab", "20:00"))
-    digest_due = (now.hour, now.minute) >= digest_at and state.status.get("digest_date") != today
+    # Fällig ab 20 Uhr – oder sofort, wenn Einträge von einem früheren Tag liegen geblieben sind
+    # (weil GitHub keinen Abendlauf gestartet hat)
+    overdue = any(d.get("queued", "0000") < today for d in state.status["digest"])
+    digest_due = overdue or ((now.hour, now.minute) >= digest_at and state.status.get("digest_date") != today)
     if state.status["digest"] and (digest_due or args.recent_days):
         send_digest(state, tg, today, log)
 
