@@ -110,7 +110,7 @@ Danach fehlt noch Schritt 5. Ohne ihn läuft der Bot nur unzuverlässig.
 
 GitHubs eigener Zeitplan ist **sehr unzuverlässig**. In der ersten Nacht kam statt
 ~30 Läufen genau einer, nachts um 2:30 Uhr. Deshalb stößt ein kostenloser
-externer Dienst, **cron-job.org**, den Bot pünktlich alle 30 Minuten an. GitHubs Zeitplan
+externer Dienst, **cron-job.org**, den Bot pünktlich alle 15 Minuten an. GitHubs Zeitplan
 bleibt als Reserve aktiv. Doppelte Abfragen verhindert der Bot selbst.
 
 **5a. Einen Schlüssel bei GitHub erstellen, der nur den Bot starten darf**
@@ -135,9 +135,8 @@ bleibt als Reserve aktiv. Doppelte Abfragen verhindert der Bot selbst.
    - **Title:** `Job-Alarm`
    - **URL:**
      `https://api.github.com/repos/drayzee213/job-alert-senior-motion-designer/actions/workflows/job-alarm.yml/dispatches`
-   - **Execution schedule:** *Custom* → Minuten **17** und **47**, Stunden **7 bis 22**,
-     alle Tage, alle Monate, alle Wochentage. Wenn ein Feld für einen „Crontab“-Ausdruck
-     angeboten wird: `17,47 7-22 * * *`
+   - **Execution schedule:** **Every 15 minutes** (alle 15 Minuten, rund um die Uhr –
+     nachts sendet der Bot ohne Ton)
 4. Reiter **Advanced**:
    - **Request method:** `POST`
    - **Headers** (jeweils „Add header“):
@@ -152,7 +151,7 @@ bleibt als Reserve aktiv. Doppelte Abfragen verhindert der Bot selbst.
    **Status 204** (oder 200) heißt: Es klappt. Unter **Actions** startet sofort ein Lauf.
    Bei **401** stimmt der Schlüssel nicht, bei **404** die URL oder die Berechtigung (5a, Schritt 5).
 
-Fertig. Ein Treffer kommt jetzt meist innerhalb von 30 Minuten nach Veröffentlichung.
+Fertig. Ein Treffer kommt jetzt meist innerhalb von 15 Minuten nach Veröffentlichung.
 Das ist deutlich schneller als die Mail-Alerts der Portale.
 
 ---

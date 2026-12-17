@@ -7,7 +7,7 @@ on:
     # wird es mit dem externen Auslöser cron-job.org (siehe README). Dieser Zeitplan ist
     # dann nur noch die Reserve; doppelte Abfragen verhindert der Bot selbst.
     # Alle 5 Minuten (ohne :00/:30), rund um die Uhr: GitHub führt nur einen kleinen Teil davon
-    # aus. Der Bot fragt höchstens alle 20 Minuten ab und sendet nachts ohne Ton.
+    # aus. Der Bot fragt höchstens alle ~15 Minuten ab und sendet nachts ohne Ton.
     - cron: "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"
   workflow_dispatch:
     inputs:
@@ -69,7 +69,7 @@ jobs:
         run: |
           ARGS=""
           if [ "$EVENT" = "schedule" ] || [ "$ZEITPLAN" = "true" ]; then
-            ARGS="$ARGS --min-abstand 20"   # automatischer Lauf: Zeitfenster beachten
+            ARGS="$ARGS --min-abstand 12"   # automatischer Lauf: höchstens alle ~15 Min. abfragen
           else
             ARGS="$ARGS --force"            # von Hand gestartet: sofort laufen
           fi
