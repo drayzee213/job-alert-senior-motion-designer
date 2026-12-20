@@ -30,12 +30,6 @@
    "last": "2026-11-05",
    "r": "still"
   },
-  "arbeitnow:head-of-club-deal-la-teste-de-buch-44649": {
-   "first": "2026-11-04",
-   "fp": "cocons du bassin|head of club deal",
-   "last": "2026-11-04",
-   "r": "nein"
-  },
   "arbeitnow:lead-product-designer-london-uk-147251": {
    "first": "2026-12-05",
    "fp": "eucalyptus|lead product designer london uk",
@@ -52,12 +46,6 @@
    "first": "2026-11-05",
    "fp": "amplitude|senior customer success manager dach north",
    "last": "2026-11-05",
-   "r": "nein"
-  },
-  "arbeitnow:responsable-dagence-itinerant-cannes-431558": {
-   "first": "2026-11-04",
-   "fp": "france d or|responsable d agence itinerant",
-   "last": "2026-11-04",
    "r": "nein"
   },
   "arbeitnow:responsable-de-boutique-h-f-boulogne-billancourt-366599": {
@@ -81,7 +69,7 @@
   "arbeitnow:senior-motion-graphic-designer-berlin-456177": {
    "first": "2026-12-19",
    "fp": "patronus|senior motion graphic designer",
-   "last": "2026-12-19",
+   "last": "2026-12-20",
    "r": "dup"
   },
   "arbeitnow:senior-motion-vfx-designer-gn-berlin-15036": {
@@ -237,7 +225,7 @@
   "indeed:in-99fd93dd578a8c1f": {
    "first": "2026-12-17",
    "fp": "zaubar|ui ux communication designer ai native design code",
-   "last": "2026-12-19",
+   "last": "2026-12-20",
    "r": "dup"
   },
   "indeed:in-a6bd99ceef7e69ce": {
@@ -477,14 +465,8 @@
   "linkedin:li-4502014670": {
    "first": "2026-12-17",
    "fp": "patronus|senior motion graphic designer",
-   "last": "2026-12-19",
+   "last": "2026-12-20",
    "r": "dup"
-  },
-  "personio:traviangames:2776934": {
-   "first": "2026-11-04",
-   "fp": "travian games|senior frontend developer",
-   "last": "2026-11-04",
-   "r": "nein"
   }
  },
  "version": 1
