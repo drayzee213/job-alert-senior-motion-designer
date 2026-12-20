@@ -6,12 +6,6 @@
    "last": "2026-11-30",
    "r": "vielleicht"
   },
-  "arbeitnow:charge-daffaires-travaux-en-hauteur-h-f-chalon-sur-saone-8047": {
-   "first": "2026-11-04",
-   "fp": "altius|charge d affaires travaux en hauteur h f",
-   "last": "2026-11-05",
-   "r": "nein"
-  },
   "arbeitnow:digital-visual-designer-hilversum-121598": {
    "first": "2026-12-16",
    "fp": "pluxbox bv|digital visual designer",
@@ -23,12 +17,6 @@
    "fp": "almedia|founding product designer",
    "last": "2026-12-17",
    "r": "vielleicht"
-  },
-  "arbeitnow:grafik-motion-designer-konstanz-227473": {
-   "first": "2026-11-04",
-   "fp": "w3 digital brands|grafik motion designer",
-   "last": "2026-11-05",
-   "r": "still"
   },
   "arbeitnow:lead-product-designer-london-uk-147251": {
    "first": "2026-12-05",
@@ -42,34 +30,16 @@
    "last": "2026-12-01",
    "r": "vielleicht"
   },
-  "arbeitnow:remote-senior-customer-success-manager-dach-north-195244": {
-   "first": "2026-11-05",
-   "fp": "amplitude|senior customer success manager dach north",
-   "last": "2026-11-05",
-   "r": "nein"
-  },
-  "arbeitnow:responsable-de-boutique-h-f-boulogne-billancourt-366599": {
-   "first": "2026-11-04",
-   "fp": "unik and|responsable de boutique h f",
-   "last": "2026-11-05",
-   "r": "nein"
-  },
   "arbeitnow:senior-event-based-robotics-research-engineer-vio-motion-estimation-berlin-145879": {
    "first": "2026-11-30",
    "fp": "promethion industries|senior event based robotics research engineer vio motion estimation",
    "last": "2026-12-01",
    "r": "vielleicht"
   },
-  "arbeitnow:senior-integrated-producer-german-speaker-berlin-488071": {
-   "first": "2026-11-04",
-   "fp": "jellyfish|senior integrated producer german speaker",
-   "last": "2026-11-05",
-   "r": "nein"
-  },
   "arbeitnow:senior-motion-graphic-designer-berlin-456177": {
    "first": "2026-12-19",
    "fp": "patronus|senior motion graphic designer",
-   "last": "2026-12-20",
+   "last": "2026-12-21",
    "r": "dup"
   },
   "arbeitnow:senior-motion-vfx-designer-gn-berlin-15036": {
@@ -96,41 +66,11 @@
    "last": "2026-12-18",
    "r": "sofort"
   },
-  "arbeitnow:ui-ux-designer-cottbus-50095": {
-   "first": "2026-11-05",
-   "fp": "migrando|ui ux designer",
-   "last": "2026-11-05",
-   "r": "vielleicht"
-  },
   "arbeitnow:ux-ui-designerin-konzeption-design-hanover-50564": {
    "first": "2026-11-23",
    "fp": "neoskop|ux ui designer konzeption design",
    "last": "2026-11-23",
    "r": "nein"
-  },
-  "arbeitsagentur:10001-1003918246-S": {
-   "first": "2026-11-05",
-   "fp": "interone|motion designer befristet",
-   "last": "2026-11-05",
-   "r": "liste"
-  },
-  "arbeitsagentur:12811-2358306-S": {
-   "first": "2026-11-05",
-   "fp": "tvn corporate media|motion designer grafikdesigner medienzentrum goseriede tvn",
-   "last": "2026-11-05",
-   "r": "liste"
-  },
-  "arbeitsagentur:15086-44502698-1012-S": {
-   "first": "2026-11-05",
-   "fp": "bechtle|video motion designer",
-   "last": "2026-11-05",
-   "r": "liste"
-  },
-  "arbeitsagentur:17486-99939988027646662-S": {
-   "first": "2026-11-05",
-   "fp": "google|senior motion designer google design platform",
-   "last": "2026-11-05",
-   "r": "liste"
   },
   "arbeitsagentur:18251-34431-S": {
    "first": "2026-11-06",
@@ -150,34 +90,10 @@
    "last": "2026-11-11",
    "r": "nein"
   },
-  "indeed:in-139c1641da8a1f7b": {
-   "first": "2026-11-05",
-   "fp": "nyra health|senior ui designer",
-   "last": "2026-11-05",
-   "r": "nein"
-  },
   "indeed:in-1d5405b6af011de5": {
    "first": "2026-11-05",
    "fp": "zalando|ai motion video specialist",
    "last": "2026-11-08",
-   "r": "nein"
-  },
-  "indeed:in-284aac3dc8a07868": {
-   "first": "2026-11-04",
-   "fp": "covet|designer",
-   "last": "2026-11-05",
-   "r": "nein"
-  },
-  "indeed:in-349de7bc34cfa927": {
-   "first": "2026-11-04",
-   "fp": "performancepixel|art director performance creatives",
-   "last": "2026-11-05",
-   "r": "nein"
-  },
-  "indeed:in-3da0f24ff7987687": {
-   "first": "2026-11-04",
-   "fp": "union sozialer einrichtungen|fotograf videofotograf",
-   "last": "2026-11-05",
    "r": "nein"
   },
   "indeed:in-64c49d5553223b58": {
@@ -216,12 +132,6 @@
    "last": "2026-12-10",
    "r": "vielleicht"
   },
-  "indeed:in-9927208ebe5c2379": {
-   "first": "2026-11-05",
-   "fp": "mai marketing automation intelligence|ui visual designer",
-   "last": "2026-11-05",
-   "r": "liste"
-  },
   "indeed:in-99fd93dd578a8c1f": {
    "first": "2026-12-17",
    "fp": "zaubar|ui ux communication designer ai native design code",
@@ -233,12 +143,6 @@
    "fp": "dentsu|motion designer",
    "last": "2026-11-16",
    "r": "dup"
-  },
-  "indeed:in-ae03cbdc4645b283": {
-   "first": "2026-11-05",
-   "fp": "fourbyte|product designer",
-   "last": "2026-11-05",
-   "r": "liste"
   },
   "indeed:in-ca17bec415822028": {
    "first": "2026-11-11",
@@ -264,29 +168,11 @@
    "last": "2026-11-06",
    "r": "still"
   },
-  "indeed:in-f2349e20e714dc65": {
-   "first": "2026-11-05",
-   "fp": "gud berlin|art director motion designer",
-   "last": "2026-11-05",
-   "r": "liste"
-  },
-  "indeed:in-f5395145bf790a55": {
-   "first": "2026-11-04",
-   "fp": "union sozialer einrichtungen ggmbh|fotograf videofotograf in der fachlichen anleitung fuer ein berliner sozialunternehmen",
-   "last": "2026-11-05",
-   "r": "nein"
-  },
   "indeed:in-fc432ef353ef238d": {
    "first": "2026-12-16",
    "fp": "almedia|founding product designer",
    "last": "2026-12-19",
    "r": "dup"
-  },
-  "indeed:in-ff7c3a5a7d891bd2": {
-   "first": "2026-11-05",
-   "fp": "fourbyte|design engineer",
-   "last": "2026-11-05",
-   "r": "liste"
   },
   "linkedin:li-4445800029": {
    "first": "2026-11-05",
@@ -318,41 +204,11 @@
    "last": "2026-11-23",
    "r": "liste"
   },
-  "linkedin:li-4479355635": {
-   "first": "2026-11-05",
-   "fp": "pb3c|grafik designer motion designer",
-   "last": "2026-11-05",
-   "r": "liste"
-  },
   "linkedin:li-4479455539": {
    "first": "2026-11-12",
    "fp": "patronus|motion graphic designer",
    "last": "2026-11-20",
    "r": "vielleicht"
-  },
-  "linkedin:li-4481307937": {
-   "first": "2026-11-05",
-   "fp": "vogel communications|motion designer associate bewegtbild animation",
-   "last": "2026-11-05",
-   "r": "liste"
-  },
-  "linkedin:li-4481860769": {
-   "first": "2026-11-05",
-   "fp": "found by few|senior motion designer",
-   "last": "2026-11-05",
-   "r": "liste"
-  },
-  "linkedin:li-4482513655": {
-   "first": "2026-11-05",
-   "fp": "gud berlin|art director motion designer",
-   "last": "2026-11-05",
-   "r": "dup"
-  },
-  "linkedin:li-4484314559": {
-   "first": "2026-11-04",
-   "fp": "crayads|motion designer social ads",
-   "last": "2026-11-05",
-   "r": "nein"
   },
   "linkedin:li-4485097455": {
    "first": "2026-11-04",
@@ -365,12 +221,6 @@
    "fp": "zalando|ai motion video specialist",
    "last": "2026-11-08",
    "r": "nein"
-  },
-  "linkedin:li-4486414006": {
-   "first": "2026-11-04",
-   "fp": "gamexcite|character animator",
-   "last": "2026-11-05",
-   "r": "still"
   },
   "linkedin:li-4487844074": {
    "first": "2026-11-11",
